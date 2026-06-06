@@ -1,0 +1,9 @@
+node_modules/
+.env
+database.db
+uploads/
+temp/
+*.log
+zipFile.zip
+backups/
+servers/
